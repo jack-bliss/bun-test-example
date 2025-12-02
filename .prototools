@@ -1,0 +1,4 @@
+bun = "1.3.3"
+
+[settings]
+detect-strategy = "only-prototools"
